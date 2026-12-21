@@ -1,4 +1,4 @@
-// Revision after length check: 139/200, kept.
+// Revision after running the entry: 139/200 verified, kept.
 // Entry: excuse for hitting snooze, cap 200 chars.
 // Six candidates were self-ranked in candidates.md;
 // the dentist peace-talks line won on fresh angle.
